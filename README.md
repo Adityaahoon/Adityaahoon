@@ -48,7 +48,7 @@ I'm a Computer Science undergraduate at **SRM Institute of Science and Technolog
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img alt="Developer coding illustration" src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e2.gif" width="100%">
+<img alt="Developer coding illustration" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%">
 
 </td>
 </tr>
