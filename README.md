@@ -1,25 +1,23 @@
+<!-- Replace every YOUR_REPO_LINK placeholder with a real repository URL. -->
+
 <div align="center">
 
-<a href="https://github.com/Adityaahoon">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,45:35206B,100:1769AA&text=Aditya%20Bhandari&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=AI%20Engineering%20%7C%20Software%20Development%20%7C%20Innovation&descAlignY=58&descSize=16" alt="Aditya Bhandari — AI Engineering, Software Development and Innovation" width="100%" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Aditya%20Bhandari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=58">
+  <img alt="Aditya Bhandari banner" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Aditya%20Bhandari&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=58">
+</picture>
 
 # Hey there, I'm Aditya Bhandari
 
-### Computer Science Undergraduate · Aspiring AI Engineer · Software Developer
+<a href="https://github.com/Adityaahoon">
+  <img alt="Typing animation of my roles" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=7C5CFF&center=true&vCenter=true&width=560&lines=AI%2FML+Engineer+in+Progress;Generative+AI+Enthusiast;Agentic+AI+Developer;Full+Stack+Developer;Data+Science+Enthusiast;Building+Intelligent+Solutions">
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=850&color=9B8CFF&center=true&vCenter=true&width=720&lines=AI%2FML+Engineer+in+Progress;Generative+AI+Enthusiast;Agentic+AI+Developer;Full+Stack+Developer;Data+Science+Enthusiast;Building+Intelligent+Solutions" alt="Animated roles: AI/ML Engineer in Progress, Generative AI Enthusiast, Agentic AI Developer, Full Stack Developer, Data Science Enthusiast, Building Intelligent Solutions" />
+<br>
 
-<p>
-  <a href="https://github.com/Adityaahoon"><img src="https://komarev.com/ghpvc/?username=Adityaahoon&style=for-the-badge&color=6C5CE7&label=PROFILE+VIEWS" alt="Profile views" /></a>
-  <a href="https://github.com/Adityaahoon?tab=followers"><img src="https://img.shields.io/github/followers/Adityaahoon?style=for-the-badge&color=2563EB&labelColor=111827&label=FOLLOWERS" alt="GitHub followers" /></a>
-  <a href="https://github.com/Adityaahoon?tab=repositories"><img src="https://img.shields.io/badge/ GitHub-Explore%20my%20repositories-181717?style=for-the-badge&logo=github" alt="Explore GitHub repositories" /></a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/aditya-bhandari-/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:adityabhandari788@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-6C5CE7?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Adityaahoon&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS">
+<a href="https://github.com/Adityaahoon?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Adityaahoon?style=for-the-badge&logo=github&color=2563EB&labelColor=111827"></a>
+<a href="https://github.com/Adityaahoon?tab=repositories"><img alt="Total stars" src="https://img.shields.io/github/stars/Adityaahoon?style=for-the-badge&logo=github&color=7C3AED&labelColor=111827"></a>
 
 </div>
 
@@ -27,178 +25,198 @@
 
 ## About Me
 
-<img align="right" alt="Developer coding illustration" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<table>
+<tr>
+<td width="65%" valign="top">
 
-I'm a Computer Science and Engineering undergraduate at **SRM Institute of Science and Technology**, India, with a strong interest in building intelligent, useful, and scalable software.
+I'm a Computer Science undergraduate at **SRM Institute of Science and Technology**, pursuing a **B.Tech in CSE**, based in India.
 
-I enjoy working across **Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Science, and Full Stack Development**. I like turning ideas into practical applications, exploring emerging technologies, and solving real-world problems through engineering.
+- Interested in **AI/ML, LLMs, Agentic AI** and **Full Stack Development**
+- I enjoy building practical, real-world AI applications
+- Drawn to research, innovation and software engineering
+- Always learning and experimenting with new technologies
 
-- Studying **B.Tech in Computer Science and Engineering** at SRM IST.
-- Exploring AI engineering, LLM applications, and multi-agent systems.
-- Building projects across computer vision, geospatial AI, automation, and web development.
-- Interested in research, innovation, and thoughtful software architecture.
-- Always learning, experimenting, and improving.
+**Currently Exploring**
 
-<br clear="right"/>
+- Advanced Machine Learning
+- Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- Multi-Agent AI Systems
+- AI Automation
+- Data Science
 
-### Currently Exploring
+</td>
+<td width="35%" align="center" valign="middle">
 
-`Advanced Machine Learning` · `Large Language Models` · `RAG` · `Multi-Agent AI Systems` · `AI Automation` · `Data Science`
+<img alt="Developer coding illustration" src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e2.gif" width="100%">
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Tech Stack
 
-Tools and technologies I have worked with or explored:
+<div align="center">
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,javascript,mysql&theme=dark" alt="Python, C, C++, Java, JavaScript and MySQL" />
-</p>
+**Languages**<br>
+<img alt="Python, C, C++, Java, JavaScript, MySQL" src="https://skillicons.dev/icons?i=py,c,cpp,java,js,mysql&theme=dark">
 
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark" alt="HTML, CSS, React and Bootstrap" />
-</p>
+**Frontend**<br>
+<img alt="HTML, CSS, React, Bootstrap" src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=dark">
 
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Node.js, Express and FastAPI" />
-</p>
+**Backend**<br>
+<img alt="Node.js, Express" src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"><br>
+<img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge&logo=fastapi&logoColor=white">
 
-### Databases and Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="MongoDB, MySQL, PostgreSQL and Firebase" />
-</p>
+**Databases**<br>
+<img alt="MongoDB, MySQL, PostgreSQL, Firebase" src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark">
 
-### AI, Machine Learning and Developer Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,docker,git,github&theme=dark" alt="TensorFlow, PyTorch, OpenCV, Docker, Git and GitHub" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LangChain-LLM%20Applications-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-111827?style=flat-square" alt="YOLO" />
-  <img src="https://img.shields.io/badge/RAG-LLM%20Retrieval-6C5CE7?style=flat-square" alt="Retrieval-Augmented Generation" />
-</p>
+**AI / Machine Learning**<br>
+<img alt="TensorFlow, PyTorch, Scikit-learn, OpenCV" src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=dark"><br>
+<img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-6D28D9?style=for-the-badge&logo=huggingface&logoColor=white">
 
-### Geospatial Technologies
-<p>
-  <img src="https://img.shields.io/badge/QGIS-Geospatial%20Analysis-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS" />
-  <img src="https://img.shields.io/badge/ArcGIS-GIS-2C7AC3?style=flat-square" alt="ArcGIS" />
-  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-Remote%20Sensing-4285F4?style=flat-square&logo=googleearth&logoColor=white" alt="Google Earth Engine" />
-</p>
+**AI Engineering**<br>
+<img alt="Docker, FastAPI" src="https://skillicons.dev/icons?i=docker,fastapi&theme=dark"><br>
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-2563EB?style=for-the-badge&logo=langchain&logoColor=white">
+<img alt="LLMs" src="https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge">
+<img alt="RAG" src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge">
+<img alt="YOLO" src="https://img.shields.io/badge/YOLO-6D28D9?style=for-the-badge">
+
+**Geospatial**<br>
+<img alt="QGIS" src="https://img.shields.io/badge/QGIS-2563EB?style=for-the-badge&logo=qgis&logoColor=white">
+<img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-6D28D9?style=for-the-badge&logo=arcgis&logoColor=white">
+<img alt="Google Earth Engine" src="https://img.shields.io/badge/Google_Earth_Engine-2563EB?style=for-the-badge&logo=googleearth&logoColor=white">
+
+</div>
 
 ---
 
 ## Featured Projects
 
-A selection of projects across AI engineering, computer vision, geospatial intelligence, and full-stack development.
-
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Code Council AI</h3>
-      <p><strong>AI Engineering Governance Platform</strong></p>
-      <p>An autonomous multi-agent code review platform that evaluates GitHub pull requests through specialized AI roles and produces structured engineering decisions.</p>
-      <ul>
-        <li>Multi-agent orchestration and planning</li>
-        <li>Security and architecture reviews</li>
-        <li>QA recommendations and risk escalation</li>
-        <li>GO / NO-GO release decisions</li>
-      </ul>
-      <p><sub>Python · FastAPI · React · GitHub Actions · Ollama</sub></p>
-      <p><em>Repository link to be added</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Underwater Pollution Detection</h3>
-      <p><strong>Deep Learning · Computer Vision</strong></p>
-      <p>A computer vision system designed to detect and localize marine waste in underwater imagery to support environmental monitoring.</p>
-      <ul>
-        <li>Underwater image enhancement</li>
-        <li>Marine waste detection and localization</li>
-        <li>YOLOv8-based detection pipeline</li>
-        <li>Research paper submitted/filed to an IEEE conference</li>
-      </ul>
-      <p><sub>Python · PyTorch · YOLOv8 · OpenCV · Google Colab</sub></p>
-      <p><em>Repository link to be added</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Parking Partner (SEAPM)</h3>
-      <p><strong>Smart Parking Management Platform</strong></p>
-      <p>A parking platform concept that helps users discover parking areas, compare prices, select slots, and manage bookings.</p>
-      <ul>
-        <li>Interactive parking maps and slot selection</li>
-        <li>Parking availability concept</li>
-        <li>Booking management</li>
-        <li>Payment workflow integration</li>
-      </ul>
-      <p><sub>React.js · Node.js · MongoDB · Firebase · REST APIs</sub></p>
-      <p><em>Repository link to be added</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>GlacioGuard AI</h3>
-      <p><strong>Geospatial AI · GLOF Risk Assessment</strong></p>
-      <p>A geospatial AI project focused on historical-to-present glacial lake monitoring and GLOF susceptibility assessment in the Kedarnath region, Uttarakhand.</p>
-      <ul>
-        <li>Satellite imagery and remote sensing analysis</li>
-        <li>Glacial lake identification</li>
-        <li>Terrain and hydrological analysis</li>
-        <li>Flood susceptibility assessment</li>
-      </ul>
-      <p><sub>Python · Google Earth Engine · QGIS · Sentinel-2 · Deep Learning</sub></p>
-      <p><em>Repository link to be added</em></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>VendorAssist AI</h3>
-      <p><strong>Enterprise Query Automation Prototype</strong></p>
-      <p>An AI-powered prototype for automating vendor payment queries and supporting accounts-payable workflows.</p>
-      <ul>
-        <li>Vendor email query processing</li>
-        <li>Invoice and payment status lookup</li>
-        <li>Automated response handling</li>
-        <li>Human review, escalation, and analytics</li>
-      </ul>
-      <p><sub>Python · AI/LLM Concepts · SQLite · Web Technologies</sub></p>
-      <p><em>Repository link to be added</em></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>More on GitHub</h3>
-      <p>Explore my repositories for experiments, coursework, prototypes, and other development work.</p>
-      <p>
-        <a href="https://github.com/Adityaahoon?tab=repositories">
-          <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Code Council AI
+*AI Engineering Governance Platform*
+
+An autonomous multi-agent platform that reviews GitHub pull requests through specialized AI agents.
+
+- Multi-agent orchestration and AI code reviews
+- Security vulnerability and architecture analysis
+- Automated QA and testing recommendations
+- GO / NO-GO release decisions
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square)
+
+[Repository](YOUR_REPO_LINK)
+
+</td>
+<td width="50%" valign="top">
+
+### Underwater Pollution Detection
+*Deep learning for marine waste detection*
+
+A computer vision system that detects marine waste and underwater pollution. An IEEE conference paper has been submitted (not yet published).
+
+- Underwater image enhancement
+- YOLOv8-based detection and localization
+- Environmental monitoring
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-6D28D9?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+
+[Repository](YOUR_REPO_LINK)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Parking Partner (SEAPM)
+*Smart parking management platform*
+
+Find parking, view availability, compare prices and manage bookings.
+
+- Interactive parking maps
+- Real-time availability concept
+- Slot selection and booking management
+- Payment integration
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![REST](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square)
+
+[Repository](YOUR_REPO_LINK)
+
+</td>
+<td width="50%" valign="top">
+
+### GlacioGuard AI
+*GLOF susceptibility assessment, Kedarnath*
+
+A geospatial AI project for historical-to-present glacial lake monitoring and Glacial Lake Outburst Flood susceptibility.
+
+- Satellite imagery analysis and glacial lake identification
+- Remote sensing, terrain and hydrological analysis
+- Flood susceptibility assessment
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![Sentinel-2](https://img.shields.io/badge/Sentinel--2-6D28D9?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-2563EB?style=flat-square)
+
+[Repository](YOUR_REPO_LINK)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### VendorAssist AI
+*Vendor payment query automation prototype*
+
+An AI-powered prototype for an enterprise problem statement that automates vendor payment queries.
+
+- Vendor email query processing and invoice status lookup
+- Automated responses with human-in-the-loop review
+- Query escalation and analytics
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-6D28D9?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Web](https://img.shields.io/badge/Web-2563EB?style=flat-square)
+
+[Repository](YOUR_REPO_LINK)
+
+</td>
+</tr>
 </table>
 
 ---
 
-## GitHub Analytics
+## GitHub Statistics
 
 <div align="center">
 
-<a href="https://github.com/Adityaahoon">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Adityaahoon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="Aditya's GitHub statistics" />
-</a>
-<a href="https://github.com/Adityaahoon">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityaahoon&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used programming languages" />
-</a>
+<img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=Adityaahoon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C5CFF&icon_color=22D3EE&text_color=C9D1D9">
+<img alt="Most used languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adityaahoon&layout=compact&hide_border=true&bg_color=0D1117&title_color=7C5CFF&text_color=C9D1D9">
 
-<a href="https://github.com/Adityaahoon">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Adityaahoon&hide_border=true&background=0D1117&ring=A78BFA&fire=60A5FA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
-</a>
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Adityaahoon&hide_border=true&background=0D1117&ring=7C5CFF&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E">
 
-<a href="https://github.com/Adityaahoon">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adityaahoon&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=60A5FA&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-</a>
+<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Adityaahoon&bg_color=0D1117&color=C9D1D9&line=7C5CFF&point=22D3EE&area=true&area_color=7C5CFF&hide_border=true">
 
 </div>
 
@@ -206,27 +224,24 @@ A selection of projects across AI engineering, computer vision, geospatial intel
 
 ## Contribution Snake
 
+<!-- Requires .github/workflows/snake.yml to run successfully once. Until it does, these images will not load. -->
 <div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake.svg" />
-  <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Adityaahoon/Adityaahoon/output/github-snake-dark.svg">
 </picture>
-
 </div>
-
-> **Setup note:** The snake will appear after the GitHub Actions workflow at `.github/workflows/snake.yml` has been committed to the profile repository and run successfully. It publishes the SVG files to the `output` branch; it is not active until that first successful run.
 
 ---
 
-## Achievements & Interests
+## Achievements and Interests
 
-- **Swimming:** National-level swimmer; three-time national swimming champion.
-- **Karate:** State-level karate champion.
-- **Hackathons:** 3rd place in a CTECH department hackathon and 2nd place in the virtual KIIT hackathon.
-- **AI and research:** Interested in applied AI research, intelligent systems, and emerging technologies.
-- **Building:** Enjoy developing practical software solutions that address real-world problems.
+- National-level swimming participation and achievements
+- State-level karate achievement
+- Hackathon participation and placements
+- Interest in AI research and innovation
+- Building practical software solutions
 
 ---
 
@@ -234,22 +249,17 @@ A selection of projects across AI engineering, computer vision, geospatial intel
 
 <div align="center">
 
-<a href="https://github.com/Adityaahoon"><img src="https://img.shields.io/badge/GitHub-Adityaahoon-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-<a href="https://www.linkedin.com/in/aditya-bhandari-/"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Bhandari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-<a href="mailto:adityabhandari788@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
+<a href="https://github.com/Adityaahoon"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/aditya-bhandari-/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:adityabhandari788@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="YOUR_INSTAGRAM_LINK"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=white"></a>
+<a href="YOUR_X_LINK"><img alt="X" src="https://img.shields.io/badge/X-2563EB?style=for-the-badge&logo=x&logoColor=white"></a>
+<a href="YOUR_YOUTUBE_LINK"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-6D28D9?style=for-the-badge&logo=youtube&logoColor=white"></a>
 
-</div>
-
-*Instagram, X (Twitter), and YouTube links can be added when you choose to share those profile URLs.*
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1769AA,55:35206B,100:080B16&height=120&section=footer" width="100%" alt="Blue and purple gradient footer" />
+<br><br>
 
 **Building, Learning, Innovating — One Project at a Time.**
 
-<sub>Thanks for stopping by. Feel free to explore my work and connect!</sub>
+<img alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer">
 
 </div>
