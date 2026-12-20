@@ -1,32 +1,33 @@
-# Contribution snake for the GitHub profile README.
-#
-# This file must live in the profile repository:
-#   Adityaahoon/Adityaahoon
-#   .github/workflows/snake.yml
-#
-# It is not active until GitHub Actions runs it successfully.
-# A successful run publishes two SVGs on the `output` branch:
-#   github-contribution-grid-snake.svg
-#   github-contribution-grid-snake-dark.svg
-#
-# Setup:
-#   1. Push this workflow to the default branch of Adityaahoon/Adityaahoon.
-#   2. Settings → Actions → General → Workflow permissions → Read and write permissions.
-#   3. Actions → Generate contribution snake → Run workflow.
-#   4. Confirm the `output` branch exists and contains both SVG files.
-#   5. The README embed then loads those files. Until that run succeeds,
-#      the snake is not live.
-
-name: Generate contribution snake
+name: Generate Contribution Snake
 
 on:
   schedule:
-    # Daily at 00:00 UTC. GitHub may delay scheduled runs.
     - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Adityaahoon
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish snake to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
+
 
 jobs:
   generate:
